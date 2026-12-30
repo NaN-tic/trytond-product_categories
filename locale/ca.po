@@ -29,3 +29,7 @@ msgstr "Un altre"
 msgctxt "selection:product.category,kind:"
 msgid "View"
 msgstr "Vista"
+
+msgctxt "field:product.category,sequence:"
+msgid "Sequence"
+msgstr "Seqüència"
