@@ -20,7 +20,9 @@ msgstr "El producto \"%(template)s\" le faltan categorías requeridas: %(categor
 
 msgctxt "model:ir.message,text:repeated_unique"
 msgid "The template \"%(template)s\" has repeated categories marked as unique"
-msgstr "Hay categorías repetidas marcadas como única en la plantilla \"%s\"."
+msgstr ""
+"La plantilla \"%(template)s\" tiene categorías repetidas marcadas como "
+"únicas."
 
 msgctxt "selection:product.category,kind:"
 msgid "Other"
@@ -29,3 +31,7 @@ msgstr "Otros"
 msgctxt "selection:product.category,kind:"
 msgid "View"
 msgstr "Vista"
+
+msgctxt "field:product.category,sequence:"
+msgid "Sequence"
+msgstr "Secuencia"
